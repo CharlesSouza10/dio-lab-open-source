@@ -1,0 +1,31 @@
+# 🌍 DiversiTrack
+
+**DiversiTrack** é uma plataforma open source para monitorar, medir e melhorar indicadores de **diversidade e inclusão** dentro de empresas e organizações.  
+O objetivo é fornecer um sistema transparente, colaborativo e acessível para ajudar times de RH, gestores e ONGs a acompanhar métricas de diversidade e tomar decisões baseadas em dados.
+
+---
+
+## ✨ Funcionalidades
+- 👥 **Cadastro de colaboradores** com atributos relacionados à diversidade (gênero, etnia, PCD, idade, etc.).  
+- 📊 **Dashboard interativo** com gráficos e métricas sobre diversidade.  
+- 📑 **Geração de relatórios automáticos** (PDF/Excel).  
+- 🎓 **Controle de treinamentos obrigatórios** de inclusão e diversidade.  
+- 💼 **Módulo de vagas inclusivas**, priorizando diversidade em processos seletivos.  
+
+---
+
+## 🛠 Tecnologias
+- **Back-end:** Python (FastAPI/Django) ou Node.js  
+- **Banco de dados:** MongoDB ou PostgreSQL  
+- **Front-end:** React ou Flutter (para versão mobile)  
+- **Relatórios:** Matplotlib/Plotly (Python) ou Recharts (React)  
+- **Deploy:** Docker + GitHub Actions  
+
+---
+
+## 🚀 Como rodar o projeto
+
+### 1. Clone o repositório
+```bash
+git clone https://github.com/seu-usuario/diversitrack.git
+cd diversitrack
